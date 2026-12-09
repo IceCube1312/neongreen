@@ -1,0 +1,2 @@
+.set ALIGN_TO_PAGE 1<<0
+.set MEM_INFO 1<<0
