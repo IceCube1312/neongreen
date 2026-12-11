@@ -43,7 +43,13 @@ stack_top:
 .global _start
 .type _start, @function
 _start:
+
 mov $stack_top, %esp
+pushl %ebx
+pushl %eax
+
+#pushing the magic num and multiboot struct pointer onto the stack to access it later in kernel_main
+
 call kernel_main
 cli
 1:
